@@ -1,0 +1,31 @@
+.film-card{
+    background-color: var(--cor-fundo-card);
+    border: 2px solid var(--cinza);
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 4px 8px;
+    transition: transform 0.3s ease;
+}
+
+.film-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+ 
+.film-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+ 
+.film-card h2 {
+    font-size: 1.2rem;
+    color: var(--cor-texto-escuro);
+    margin: 10px 0 5px 0;
+}
+ 
+.film-card p {
+    font-size: 0.9;
+    color: var(--cor-texto-escuro);
+    margin: 0;
+}
